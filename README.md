@@ -33,6 +33,7 @@
 Causal inference project analyzing a marketing campaign experiment to determine statistical significance, then applying uplift modeling to identify which specific customers the ad genuinely influences enabling targeted campaign spend over blanket outreach.
 
 **Tech:** Python, Pandas, SciPy, Statsmodels, Scikit-learn, Scikit-Uplift (XGBoost), Matplotlib, Streamlit
+
 [GitHub Repo](https://github.com/Edduh20/Marketing-A-B-Testing-Uplifting-Modelling-Project.git) | [Live Demo](https://marketing-a-b-testing-uplifting-modelling-project.streamlit.app/)
 
 ### 💊 Medicine Recommendation & Medical RAG System
@@ -40,6 +41,7 @@ Causal inference project analyzing a marketing campaign experiment to determine 
 AI-powered healthcare application that predicts diseases from symptoms, recommends medications and answers medical questions using Retrieval-Augmented Generation (RAG) with WHO knowledge base documents.
 
 **Tech:** Python, Scikit-learn, Hugging Face, LangChain, FAISS, Gemini, FastAPI, Streamlit  
+
 [GitHub Repo](https://github.com/Edduh20/Medicine-ML-and-RAG-System.git) | [Live Demo](https://diagnosaimedicine-ml-and-rag-system-2.streamlit.app/)
 
 ### 💳 Credit Card Fraud Detection  
