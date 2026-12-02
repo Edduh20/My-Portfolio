@@ -44,6 +44,14 @@ AI-powered healthcare application that predicts diseases from symptoms, recommen
 
 [GitHub Repo](https://github.com/Edduh20/Medicine-ML-and-RAG-System.git) | [Live Demo](https://diagnosaimedicine-ml-and-rag-system-2.streamlit.app/)
 
+### 📉 Customer Churn Prediction & Segmentation
+
+Machine learning system that predicts telecom customer churn, segments customers with KMeans and estimates customer lifetime value (CLV) to target retention spend, delivered as a Streamlit app for single-customer and batch scoring.
+
+**Tech:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit
+
+[GitHub Repo](add link) | [Live Demo](add link)
+
 ### 💳 Credit Card Fraud Detection  
 
 Detect fraudulent transactions using XGBoost and Scikit-learn models with data visualization and analysis.  
