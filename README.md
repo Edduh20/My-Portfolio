@@ -72,7 +72,6 @@ Forecast close stock prices using historical market data.
 ## 👨‍🎓 Education
 **BSc. Computer Science** — St. Paul's University  
 **Second Class Honours - Upper Division**
-*Graduated - 2026*
 
 ---
 
