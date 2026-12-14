@@ -1,8 +1,10 @@
-# Edwin Chacha Maroa | Software Engineer • Data Scientist • Machine Learning Engineer
+# Edwin Chacha Maroa | Data Scientist • Machine Learning Engineer
+
+🌐 [Portfolio Website](https://edwin-chacha-portfolio.netlify.app/)
 
 🚀 Passionate about building intelligent software powered by Machine Learning and Generative AI.
 
-👨‍💻 Software Engineer with experience in Python, Machine Learning, Data Science, Retrieval-Augmented Generation (RAG) and backend development.
+👨‍💻 Data Scientist & Machine Learning Engineer with experience in Python, Machine Learning, Data Science, Retrieval-Augmented Generation (RAG) and backend development.
 
 🧠 Interested in AI applications, data-driven systems, and scalable software solutions.
 
