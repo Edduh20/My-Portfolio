@@ -34,7 +34,7 @@
 
 Causal inference project analyzing a marketing campaign experiment to determine statistical significance, then applying uplift modeling to identify which specific customers the ad genuinely influences enabling targeted campaign spend over blanket outreach.
 
-**Tech:** Python, Pandas, SciPy, Statsmodels, Scikit-learn, Scikit-Uplift (XGBoost), Matplotlib, Streamlit
+**Tech:** Python, Pandas, SciPy, Statsmodels, Scikit-learn, Scikit-Uplift (XGBoost), Matplotlib, FastAPI, Streamlit
 
 [GitHub Repo](https://github.com/Edduh20/Marketing-A-B-Testing-Uplifting-Modelling-Project.git) | [Live Demo](https://marketing-a-b-testing-uplifting-modelling-project.streamlit.app/)
 
