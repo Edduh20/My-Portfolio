@@ -50,7 +50,7 @@ Machine learning system that predicts telecom customer churn, segments customers
 
 **Tech:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit
 
-[GitHub Repo](add link) | [Live Demo](add link)
+[GitHub Repo](https://github.com/Edduh20/Churn-Prediction-System) | [Live Demo](https://churn-prediction-system-3456.streamlit.app)
 
 ### 💳 Credit Card Fraud Detection  
 
